@@ -8,9 +8,8 @@ The Student Task Management System is a web-based application that helps student
 
 Team Members
 
-- Omkar Adsul – Project Planning, Coordination and Documentation
-- Vidya KhedkarB – Frontend Development and UI Design
-- Nikita Bandale – Backend Development, Testing and Debugging
+- Adsul Omkar – Frontend Development and UI Design
+- Funde Sonu – Backend Development, Testing and Debugging
 
 Project Objectives
 

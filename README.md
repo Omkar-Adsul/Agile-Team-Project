@@ -8,8 +8,8 @@ The Student Task Management System is a web-based application that helps student
 
 Team Members
 
-- Omkar Adsul – Frontend Development and UI Design
-- Sonu Funde – Backend Development, Testing and Debugging
+- Omkar Adsul – Frontend Development and UI Design.
+- Sonu Funde – Backend Development, Testing and Debugging.
 
 Project Objectives
 
